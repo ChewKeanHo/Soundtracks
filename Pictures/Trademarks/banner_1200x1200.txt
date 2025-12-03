@@ -1,0 +1,29 @@
+# Copyright 2025 (Holloway) Chew, Kean Ho <hello@hollowaykeanho.com>
+#
+#
+# Licensed under (Holloway) Chew, Kean Ho's Liberal License (the 'License').
+# You must comply with the license to use the content. Get the License at:
+#
+# https://doi.org/10.5281/zenodo.13770769
+#
+# You MUST ensure any interaction with the content STRICTLY COMPLIES with
+# the permissions and limitations set forth in the license.
+#
+#
+# This is the product brand printed across its entire system contents like
+# help section and etc. It starts at the first non-empty line.
+
+
+
+(Holloway) Chew, Kean Ho's
+ SSSSS   OOOOO  UU   UU NN   NN DDDDD
+SS      OO   OO UU   UU NNN  NN DD  DD
+ SSSSS  OO   OO UU   UU NN N NN DD   DD
+     SS OO   OO UU   UU NN  NNN DD   DD
+ SSSSS   OOOO0   UUUUU  NN   NN DDDDDD
+
+TTTTTTT RRRRRR    AAA    CCCCC  KK  KK  SSSSS
+  TTT   RR   RR  AAAAA  CC    C KK KK  SS
+  TTT   RRRRRR  AA   AA CC      KKKK    SSSSS
+  TTT   RR  RR  AAAAAAA CC    C KK KK       SS
+  TTT   RR   RR AA   AA  CCCCC  KK  KK  SSSSS
